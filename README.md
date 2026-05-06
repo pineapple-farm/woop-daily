@@ -164,3 +164,7 @@ woop-daily/
 ## License
 
 MIT
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/reffwu/woop-daily.svg)](https://skill-history.com/reffwu/woop-daily)
